@@ -1,0 +1,12 @@
+{
+	"masterVersionFile":"https://raw.githubusercontent.com/andrzejsokolowski/starsector-skipeasycombat/main/skipeasycombat.version",
+	"changelogURL":"https://raw.githubusercontent.com/andrzejsokolowski/starsector-skipeasycombat/main/changelog.txt",
+	"modName":"SkipEasyCombat",
+	"modVersion": {
+		"major":0,
+		"minor":1,
+		"patch":0
+	},
+	"starsectorVersion":"0.98.5a-RC10",
+	"directDownloadURL":"https://github.com/andrzejsokolowski/starsector-skipeasycombat/releases/latest/download/SkipEasyCombat.zip"
+}

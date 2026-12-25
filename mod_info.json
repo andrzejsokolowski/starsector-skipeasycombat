@@ -1,0 +1,19 @@
+{
+  "id": "skipeasycombat",
+  "name": "SkipEasyCombat",
+  "author": "Oddisz",
+  "utility": "true",
+  "version": "0.1.0",
+  "description": "Lets your second-in-command handle a fight you are sure to win, even when the enemy does not flee.",
+  "gameVersion": "0.98.5a-RC10",
+  "jars": ["jars/SkipEasyCombat.jar"],
+  "modPlugin": "skipeasycombat.SkipEasyCombatModPlugin",
+  "updateCheckURL": "https://raw.githubusercontent.com/andrzejsokolowski/starsector-skipeasycombat/main/skipeasycombat.version",
+  "dependencies": [
+    {
+      "id": "lunalib",
+      "name": "LunaLib",
+      "version": { "major": "2", "minor": "0", "patch": "0" }
+    }
+  ]
+}
