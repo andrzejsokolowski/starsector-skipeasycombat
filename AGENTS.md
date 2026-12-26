@@ -24,4 +24,10 @@ folder), runs the checks and writes `SkipEasyCombat.zip` in this folder.
 
 ## Layout
 
-- `src/skipeasycombat/SkipEasyCombatModPlugin` - entry point. Only logs that the mod loaded so far.
+- `src/skipeasycombat/SkipEasyCombatModPlugin` - entry point: loads ships.json, adds the transient script.
+- `SkipScript` - watches each frame for the pre-battle screen. `SkipOption` - the option, the picker, the checks.
+- `DialogWrapper` - stands in for the fleet dialog while the option shows, passes everything else on.
+- `Grading` - strength of a ship and a side, never-skip rules, bounty and quest detection.
+- `VanillaPursuit` - the game's autoresolved pursuit, copied. It treats every fight as an escape, so losers can get away.
+- `data/config/skipeasycombat/ships.json` - hand-set ratings and the never-skip list.
+- `design/ship-strength.html` - the dropped stats formula. Not used.

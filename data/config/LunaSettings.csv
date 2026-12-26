@@ -1,0 +1,4 @@
+fieldID,fieldName,fieldType,defaultValue,secondaryValue,fieldDescription,minValue,maxValue,tab
+sec_enabled,Skip easy fights,Boolean,true,,"Adds the second-in-command option to fights the enemy does not flee from.",,,
+sec_ratio,Strength needed,Double,3.0,,"The ships you send must be this many times as strong as the enemy.",1,10,
+sec_bounty,Bounty targets count as,Double,1.5,,"Bounty targets count as this many times stronger.",1,5,

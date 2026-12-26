@@ -1,0 +1,16 @@
+{
+	# Other mods can ship this file too: the entries are merged.
+	# A rating is the ship's strength where a Hammerhead is 10, for ships the game's own number gets wrong.
+	# Officers, S-mods, D-mods and hull damage still change it.
+	"ratings":{
+		"ziggurat":60,
+		"hive_unit":45,
+		"facet":48,
+		"shard_left":17,
+		"shard_right":17,
+	},
+	# No skip option at all when the enemy has one of these.
+	"neverSkipHulls":["tesseract"],
+	"neverSkipTags":["threat_fabricator", "dweller"],
+	"neverSkipHullmods":["high_frequency_attractor"],
+}
