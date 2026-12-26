@@ -9,6 +9,7 @@ import java.util.Map;
 import java.util.Set;
 
 import org.apache.log4j.Logger;
+import org.lwjgl.input.Keyboard;
 
 import com.fs.starfarer.api.Global;
 import com.fs.starfarer.api.campaign.BattleAPI;
@@ -111,6 +112,10 @@ final class SkipOption {
         if (all.size() != before.size() + 1) return;
         all.add(0, all.remove(all.size() - 1));
         options.restoreSavedOptions(all);
+        // Rebuilding the list drops shortcuts. Go back is the only option on this screen that has one.
+        if (options.hasOption(OptionId.GO_TO_MAIN)) {
+            options.setShortcut(OptionId.GO_TO_MAIN, Keyboard.KEY_ESCAPE, false, false, false, true);
+        }
     }
 
     /** A click: the game's ship picker, then the check of the ships picked. */

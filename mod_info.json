@@ -3,7 +3,7 @@
   "name": "SkipEasyCombat",
   "author": "Oddisz",
   "utility": "true",
-  "version":"0.2.1",
+  "version":"1.0.0",
   "description": "Lets your second-in-command handle a fight you are sure to win, even when the enemy does not flee.",
   "gameVersion": "0.98.5a-RC10",
   "jars": ["jars/SkipEasyCombat.jar"],
