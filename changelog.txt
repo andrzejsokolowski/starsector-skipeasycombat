@@ -1,3 +1,6 @@
+Version 0.2.1 (unreleased)
+- No enemy ship gets away from a skipped battle, bounty targets included.
+
 Version 0.2.0 (unreleased)
 - Added "Order your second-in-command to handle it" before battles the enemy does not flee from. You pick the ships to send.
 - The ships you send must be 3 times as strong as the enemy, or 4.5 times for bounty targets. Both numbers are in the LunaLib settings.

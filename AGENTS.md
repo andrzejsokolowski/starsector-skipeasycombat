@@ -28,6 +28,6 @@ folder), runs the checks and writes `SkipEasyCombat.zip` in this folder.
 - `SkipScript` - watches each frame for the pre-battle screen. `SkipOption` - the option, the picker, the checks.
 - `DialogWrapper` - stands in for the fleet dialog while the option shows, passes everything else on.
 - `Grading` - strength of a ship and a side, never-skip rules, bounty and quest detection.
-- `VanillaPursuit` - the game's autoresolved pursuit, copied. It treats every fight as an escape, so losers can get away.
+- `VanillaPursuit` - the game's autoresolved pursuit, copied, plus `destroyAll`: no enemy ship gets away (author, 2026-12-26).
 - `data/config/skipeasycombat/ships.json` - hand-set ratings and the never-skip list.
 - `design/ship-strength.html` - the dropped stats formula. Not used.

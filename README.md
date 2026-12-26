@@ -13,7 +13,7 @@ even when the enemy stands and fights instead of fleeing.
 - Frigates alone can't take on a capital ship.
 - The option is greyed out when your whole fleet is not strong enough.
 - There is no option against stations, quest targets, Tesseracts, Fabricators, Shrouded Dwellers and the guarded Ziggurat.
-- Some of the losing ships can still get away, as in the game's own pursuits.
+- No enemy ship gets away from a skipped battle.
 
 ## Requirements
 
