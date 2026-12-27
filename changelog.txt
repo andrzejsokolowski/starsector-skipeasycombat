@@ -1,3 +1,7 @@
+Version 1.0.1 (2026-12-27)
+- Fixed the option never showing when Ruthless Sector is installed.
+- Fixed the option never showing with Uncapped Recovery or Exotica Technologies when Nexerelin is not installed.
+
 Version 1.0.0 (2026-12-26)
 - Fixed Esc not working for "Go back" when you join a battle that is already under way.
 

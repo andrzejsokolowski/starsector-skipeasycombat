@@ -46,7 +46,17 @@ final class SkipOption {
             "data.campaign.DANexVirtuousFleetInteractionDialogPluginImpl",
             "data.campaign.DAVirtuousFleetInteractionDialogPluginImpl",
             "org.magiclib.bounty.MagicBountyFleetInteractionDialogPlugin",
-            "data.scripts.campaign.SWP_IBBInteractionDialogPlugin"));
+            "data.scripts.campaign.SWP_IBBInteractionDialogPlugin",
+            // Ruthless Sector puts one of these in place of the dialogs above, for every fleet.
+            "ruthless_sector.campaign.FleetInteractionDialogPlugin",
+            "ruthless_sector.campaign.NexCompatibleFleetInteractionDialogPlugin",
+            "ruthless_sector.campaign.MagicBountyCompatibleInteractionDialogPlugin",
+            "ruthless_sector.campaign.SwpCompatibleFleetInteractionDialogPlugin",
+            "ruthless_sector.campaign.ThiCompatibleFleetInteractionDialogPlugin",
+            "exoticatechnologies.campaign.listeners.ETFleetInteractionDialogPluginImpl",
+            "uncappedrecovery.UncappedFleetInteractionDialogPlugin"));
+    /** Dialogs of other mods already named in the log. */
+    private static final Set<String> UNKNOWN = new HashSet<>();
 
     private SkipOption() {}
 
@@ -54,7 +64,10 @@ final class SkipOption {
     static boolean isFleetDialog(InteractionDialogPlugin plugin) {
         if (!(plugin instanceof FleetInteractionDialogPluginImpl)) return false;
         String name = plugin.getClass().getName();
-        if (!DIALOGS.contains(name)) return false;
+        if (!DIALOGS.contains(name)) {
+            if (UNKNOWN.add(name)) LOG.info("SkipEasyCombat: no option on this mod's own fleet dialog: " + name);
+            return false;
+        }
         return !VANILLA.equals(name) || !Global.getSettings().getModManager().isModEnabled("nexerelin");
     }
 
